@@ -3,21 +3,10 @@
 
 **AI/ML Engineer | Generative AI | Agentic AI | LLM Systems**
 
-Building intelligent systems that bridge the gap between AI research and real-world applications.
-
 Passionate about Agentic AI, autonomous workflows, Retrieval-Augmented Generation (RAG), LLM evaluation, observability, and scalable AI infrastructure.
+The technologies listed below reflect my hands-on experience and exposure across various projects.
 
 ---
-
-### 🧠 AI & Machine Learning
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
 ### 🤖 Generative AI & Agentic AI
 
@@ -31,15 +20,19 @@ Passionate about Agentic AI, autonomous workflows, Retrieval-Augmented Generatio
 ![Multi Agent Systems](https://img.shields.io/badge/Multi_Agent_Systems-2563EB?style=for-the-badge)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
+
 ### 🔍 LLMOps, Evaluation & Observability
 
 ![LangSmith](https://img.shields.io/badge/LangSmith-121212?style=for-the-badge&logo=langchain&logoColor=white)
 ![Langfuse](https://img.shields.io/badge/Langfuse-FF6B35?style=for-the-badge)
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![DeepEval](https://img.shields.io/badge/DeepEval-7C3AED?style=for-the-badge)
 ![RAGAS](https://img.shields.io/badge/RAGAS-6D28D9?style=for-the-badge)
 ![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-0D9488?style=for-the-badge)
 ![AI Observability](https://img.shields.io/badge/AI_Observability-4338CA?style=for-the-badge)
 ![Guardrails](https://img.shields.io/badge/AI_Guardrails-DC2626?style=for-the-badge)
+
+
 
 ### 🗄️ Databases & Vector Search
 
@@ -47,10 +40,9 @@ Passionate about Agentic AI, autonomous workflows, Retrieval-Augmented Generatio
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![PGVector](https://img.shields.io/badge/PGVector-336791?style=for-the-badge)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=for-the-badge)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-F59E0B?style=for-the-badge)
+![Amazon OpenSearch](https://img.shields.io/badge/Amazon_OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white)
+![Amazon S3 Vectors](https://img.shields.io/badge/Amazon_S3_Vectors-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+
 
 ### ⚙️ Backend & Software Engineering
 
@@ -64,16 +56,53 @@ Passionate about Agentic AI, autonomous workflows, Retrieval-Augmented Generatio
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
 
+### 🧠 AI & Machine Learning
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+
 ### ☁️ Cloud, MLOps & DevOps
 
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+### 🚀 AWS Cloud Services
+
+![Amazon EC2](https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
+![Amazon ECS](https://img.shields.io/badge/Amazon_ECS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Amazon EKS](https://img.shields.io/badge/Amazon_EKS-FF9900?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Amazon ECR](https://img.shields.io/badge/Amazon_ECR-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![AWS Fargate](https://img.shields.io/badge/AWS_Fargate-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
+![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![Amazon S3 Vectors](https://img.shields.io/badge/Amazon_S3_Vectors-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![Amazon RDS](https://img.shields.io/badge/Amazon_RDS-527FFF?style=for-the-badge&logo=amazonrds&logoColor=white)
+![Amazon DynamoDB](https://img.shields.io/badge/Amazon_DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
+![Amazon OpenSearch](https://img.shields.io/badge/Amazon_OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white)
+![Amazon CloudWatch](https://img.shields.io/badge/Amazon_CloudWatch-FF4F8B?style=for-the-badge&logo=amazoncloudwatch&logoColor=white)
+![AWS Secrets Manager](https://img.shields.io/badge/AWS_Secrets_Manager-DD344C?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![AWS IAM](https://img.shields.io/badge/AWS_IAM-DD344C?style=for-the-badge&logo=amazoniam&logoColor=white)
+![Amazon VPC](https://img.shields.io/badge/Amazon_VPC-8C4FFF?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Amazon API Gateway](https://img.shields.io/badge/Amazon_API_Gateway-FF4F8B?style=for-the-badge&logo=amazonapigateway&logoColor=white)
+![Amazon SQS](https://img.shields.io/badge/Amazon_SQS-FF4F8B?style=for-the-badge&logo=amazonsqs&logoColor=white)
+![Amazon SNS](https://img.shields.io/badge/Amazon_SNS-FF4F8B?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![AWS Step Functions](https://img.shields.io/badge/AWS_Step_Functions-FF4F8B?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Amazon EventBridge](https://img.shields.io/badge/Amazon_EventBridge-FF4F8B?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Amazon Bedrock](https://img.shields.io/badge/Amazon_Bedrock-01A88D?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Amazon SageMaker](https://img.shields.io/badge/Amazon_SageMaker-01A88D?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![AWS Glue](https://img.shields.io/badge/AWS_Glue-8C4FFF?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Amazon Athena](https://img.shields.io/badge/Amazon_Athena-8C4FFF?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+
 
 ### 💻 Frontend & AI Interfaces
 
@@ -99,5 +128,3 @@ Passionate about Agentic AI, autonomous workflows, Retrieval-Augmented Generatio
 - Production AI Deployment & MLOps
 
 ---
-
-> Building AI systems that go beyond prototypes.
